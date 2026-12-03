@@ -63,6 +63,7 @@ export interface ReceivedEditor {
     | "photos"
     | "art"
     | "games"
+    | "videos"
     | "faculty";
   position: "EIT" | "E" | "EIC";
 }
@@ -85,7 +86,8 @@ export interface ReceivedRecruitmentsArrayDisplay {
     | "science"
     | "photos"
     | "art"
-    | "games",
+    | "games"
+    | "videos",
   ][number];
   date: string;
   description: string;
@@ -100,6 +102,7 @@ export type Department =
   | "sports"
   | "ae"
   | "games"
+  | "videos"
   | "media"
   | "spec-plus";
 
@@ -114,6 +117,7 @@ export const DepartmentsArray = [
   "media",
   "spec-plus",
   "games",
+  "videos",
 ] as const;
 
 export const DepartmentsArrayDisplay = [
@@ -127,4 +131,5 @@ export const DepartmentsArrayDisplay = [
   "Media",
   "Spec+",
   "Games",
+  "Videos",
 ];
